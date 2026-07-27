@@ -35,11 +35,7 @@
     line-height: 1.6;
   }
   main { max-width: 720px; margin: 0 auto; }
-  h1 {
-    font-size: 1.75rem;
-    line-height: 1.25;
-    margin: 0 0 6px;
-  }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
   h2 {
     font-size: 1.2rem;
     line-height: 1.3;
@@ -47,10 +43,7 @@
     padding-top: 18px;
     border-top: 1px solid var(--line);
   }
-  h3 {
-    font-size: 1rem;
-    margin: 22px 0 6px;
-  }
+  h3 { font-size: 1rem; margin: 22px 0 6px; }
   p, li { margin: 0 0 12px; }
   ul { padding-left: 22px; }
   li { margin-bottom: 8px; }
@@ -89,108 +82,127 @@
   <h1>Privacy Policy — Juice Tower Defense</h1>
   <p class="sub">
     App: Juice Tower Defense (Android)<br>
-    Package name: <code>com.bllearcorp.juicetd</code><br>
+    Package name: <code>com.bllearcorp.juicetowerdefense</code><br>
     Last updated: 27 July 2026
   </p>
 
   <div class="box">
-    <p><strong>The short version.</strong> Juice Tower Defense is a single-player game that runs entirely on your device. It has no accounts and no sign-up. We do not collect any data about you. Your game progress is saved in a file on your own phone, and the app does not send it anywhere.</p>
+    <p><strong>The short version.</strong> Juice Tower Defense is a single-player game. It has no accounts and no sign-up, and your game progress is saved only on your own device — we never receive it.</p>
+    <p>The game is free and supported by adverts, served by <strong>Google AdMob</strong>. To show and measure those adverts, Google collects some data from your device, including your advertising ID and IP address. That is the only data collection in this app, and the rest of this page explains it in full. A one-off in-app purchase removes the adverts entirely.</p>
   </div>
 
-  <h2>What we collect</h2>
-  <p>Nothing. We do not receive any data from the app, because the app does not send any.</p>
-  <p>Specifically, the game does not ask for, collect, or store:</p>
+  <h2>Who we are</h2>
+  <p>Juice Tower Defense is made by BllearCorp, a solo developer. Contact: <a href="mailto:bllearcorp@gmail.com">bllearcorp@gmail.com</a>.</p>
+  <p>We run no servers of our own. We never receive your game data and we build no profile of you. Everything described below as collected is collected by Google in order to serve adverts — not by us.</p>
+
+  <h2>What is collected, and by whom</h2>
+
+  <h3>By us: nothing</h3>
+  <p>There is no account system, no analytics service and no crash reporting in this app. No data reaches us at any point.</p>
+
+  <h3>By Google AdMob: data used to show and measure adverts</h3>
+  <p>The game includes the Google Mobile Ads SDK. When an advert loads, Google may collect and process:</p>
+  <ul>
+    <li><strong>Your advertising ID (AAID)</strong> — a resettable identifier Android provides specifically for advertising;</li>
+    <li><strong>Your IP address</strong>, from which an approximate location (typically city or region level) can be derived;</li>
+    <li><strong>Device and app information</strong> — device model, operating system version, language, screen size, and this app's identity and version;</li>
+    <li><strong>Advert interaction data</strong> — that an advert was requested, shown, viewed or tapped.</li>
+  </ul>
+  <p>Google uses this to select adverts, measure their performance, limit how often you see the same one, and detect fraud. Depending on your settings and where you live, it may also be used to personalise the adverts you see.</p>
+  <p>Google acts as an independent controller of this data. What it does with it is governed by Google's policies, not ours:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a></li>
+    <li><a href="https://support.google.com/admob/answer/9012903">Google AdMob and its advertising partners</a></li>
+  </ul>
+  <p>We do not sell your data. Our own access is limited to aggregate, anonymous reporting — how many adverts were shown and what they earned. That identifies nobody.</p>
+
+  <h3>What is not collected</h3>
+  <p>Neither we nor the game asks for or collects:</p>
   <ul>
     <li>your name, email address, phone number, or any account details;</li>
-    <li>any device identifier, including the Android advertising ID (AAID);</li>
-    <li>your location;</li>
     <li>your contacts, photos, files, camera, or microphone;</li>
-    <li>analytics, usage tracking, or crash reports.</li>
+    <li>precise GPS location — the app has no location permission and never requests one;</li>
+    <li>your game progress, saves, scores or statistics — these never leave your device.</li>
   </ul>
-  <p>The game requests <strong>no Android permissions at all</strong>. You can confirm this on the Google Play listing under "App permissions", or on your phone under Settings &rarr; Apps &rarr; Juice Tower Defense &rarr; Permissions.</p>
+
+  <h2>Permissions the app requests</h2>
+  <ul>
+    <li><code>android.permission.INTERNET</code> — needed to load adverts, and used for nothing else. The game itself plays fully offline.</li>
+    <li><code>com.google.android.gms.permission.AD_ID</code> — required by Android 13 and later for the advertising ID AdMob uses.</li>
+  </ul>
+  <p>Both come from the advertising SDK. The game requests no other permission of any kind.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Remove the adverts.</strong> The in-app "Quiet Hours" purchase turns off every advert in the game, permanently, on that device.</li>
+    <li><strong>Reset or delete your advertising ID.</strong> Android Settings &rarr; Privacy &rarr; Ads. Deleting it stops apps receiving an identifier at all; resetting it starts a fresh one.</li>
+    <li><strong>Turn off advert personalisation</strong> in the same Android settings screen. You will still see adverts, but they will not be personalised.</li>
+    <li><strong>Play offline.</strong> The game is fully playable with no connection. With no network, no advert loads and nothing is sent anywhere.</li>
+  </ul>
 
   <h2>What is stored on your device</h2>
-  <p>The game keeps your progress in the app's own private storage area, in files that only this app can read. These files are:</p>
+  <p>The game keeps your progress in the app's own private storage, in files only this app can read:</p>
   <ul>
     <li><code>save_data.cfg</code> — your save file;</li>
-    <li><code>save_backup.cfg</code> — a copy of the save file, kept so a failed write cannot lose your progress;</li>
+    <li><code>save_backup.cfg</code> — a copy, kept so a failed write cannot lose your progress;</li>
     <li><code>last_run_card.png</code> — the image the game draws when you use the Share button.</li>
   </ul>
 
   <h3>What is inside the save file</h3>
-  <p>All of it is game data. In detail:</p>
+  <p>All of it is game data, and none of it is transmitted:</p>
   <ul>
-    <li><strong>Play statistics:</strong> high score, best wave, total runs, lifetime kills, towers built, bosses killed, gold earned, best combo, and total time played.</li>
-    <li><strong>Progression:</strong> prestige currency, scrap, meta upgrades, achievements, map progress and stars, endless-mode bests, tower experience, codex kill counts, season and challenge progress, claimed milestones, and the names you type for your own upgrade presets.</li>
-    <li><strong>Local high-score table:</strong> up to ten entries, each holding a score, the wave reached, stars, and a date and time taken from your device's clock. No name is stored — the game never asks you for one.</li>
-    <li><strong>Run history:</strong> a rolling list of your last 20 runs, each tagged with a day number worked out from your device's calendar date.</li>
-    <li><strong>Daily and streak dates:</strong> day and month numbers from your device's calendar, used so daily challenges, streaks and seasonal content change over time without a server.</li>
-    <li><strong>Ghost replays:</strong> snapshots of your own best runs, stored as the positions of your towers on the game board. These are in-game screen coordinates. They are not a real-world location and have nothing to do with GPS.</li>
-    <li><strong>Cosmetics and unlocks:</strong> which skin bundles, palettes and charms are marked as owned and equipped, and a flag recording whether the "Quiet Hours" pack has turned off the promotional cards.</li>
-    <li><strong>Settings:</strong> audio volumes, fullscreen, v-sync, resolution, and accessibility options such as reduce motion, screen-shake strength, damage numbers, FPS display, and colour-blind mode.</li>
-    <li><strong>One promo id:</strong> the identifier of the last promotional card shown, so the same one is not shown twice in a row.</li>
+    <li><strong>Play statistics:</strong> high score, best wave, total runs, lifetime kills, creatures built, bosses killed, gold earned, best combo, total time played.</li>
+    <li><strong>Progression:</strong> prestige, scrap, meta upgrades, achievements, map progress and stars, endless bests, creature mastery, codex kill counts, season and challenge progress, claimed milestones, and names you type for your own upgrade presets.</li>
+    <li><strong>Local high-score table:</strong> up to ten entries of score, wave, stars and a date from your device clock. No name is stored — the game never asks for one.</li>
+    <li><strong>Run history:</strong> your last 20 runs, each tagged with a day number from your device's calendar.</li>
+    <li><strong>Daily and streak dates:</strong> day and month numbers from your device clock, so daily and seasonal content changes without a server.</li>
+    <li><strong>Ghost replays:</strong> snapshots of your best runs as creature positions on the game board. These are in-game screen coordinates, not a real-world location.</li>
+    <li><strong>Cosmetics and unlocks:</strong> which skins, palettes and charms are owned and equipped, and whether the advert-removal purchase is active.</li>
+    <li><strong>Settings:</strong> audio volumes and accessibility options such as reduce motion, screen-shake strength, damage numbers and colour-blind mode.</li>
   </ul>
-  <p>Because the save records dates and times from your device clock, someone who could read the file could tell roughly when and how often you played. It identifies nobody, and it stays on your device.</p>
-
-  <h2>Is anything sent off your device?</h2>
-  <p>No, and there are two independent reasons:</p>
-  <ul>
-    <li>The game's own code contains no networking of any kind. There is no web request, socket, multiplayer, ad SDK, analytics SDK or crash-reporting SDK anywhere in it.</li>
-    <li>The published build requests no INTERNET permission, so Android will not let the app open an internet connection even if something tried.</li>
-  </ul>
-  <p>To be straightforward about what is actually inside the app: Juice Tower Defense is built with the Godot game engine, and a standard Godot Android build includes general-purpose engine components — networking classes, and Google's Play licensing and expansion-download components — that come with the engine template. This game never uses any of them, and without the internet permission they cannot connect to anything. We mention it because anyone who inspects the app package will see those component names, and we would rather explain them than have you find them and wonder.</p>
-  <p>One honest caveat about scope: test builds made during development can carry an internet permission that the developer tools add automatically. That applies to developer test builds only. The version distributed on Google Play does not have it.</p>
+  <p>Because the save records dates from your device clock, anyone with access to the file could tell roughly when you played. It identifies nobody, and it stays on your device.</p>
 
   <h2>The clipboard: Copy Save Code and Share</h2>
-  <p>There are two places where you can deliberately move data out of the app. Both happen only when you tap a button.</p>
+  <p>Two features deliberately move data out of the app, and only when you tap a button.</p>
   <ul>
-    <li><strong>Settings &rarr; COPY SAVE CODE</strong> puts your <em>entire save file</em> onto your device's system clipboard as one long text code. This exists so you can paste it somewhere safe and restore your progress on a new phone, since the game has no cloud save.</li>
-    <li><strong>The Share button after a run</strong> puts a single line of text on the clipboard — the game name, mode, map, wave, score and stars — and writes a picture of your run into the app's private storage.</li>
+    <li><strong>Settings &rarr; COPY SAVE CODE</strong> puts your <em>entire save file</em> on the system clipboard as one long text code, so you can keep it safe or move to a new phone. There is no cloud save.</li>
+    <li><strong>The Share button after a run</strong> puts one line of text on the clipboard — game name, mode, map, wave, score, stars — and writes a picture of your run into the app's private storage.</li>
   </ul>
-  <p>The app does not upload either of these. It does not open a browser, and it does not use an image host. But once text is on your system clipboard it is outside the app's control: other apps on your device, and your keyboard app, can read the clipboard, and some phones and keyboards sync clipboard contents to your other devices or to their own services. That is your operating system's behaviour, not the game's. Please keep it in mind before tapping COPY SAVE CODE.</p>
-  <p><strong>RESTORE FROM CLIPBOARD</strong> works the other way: it reads a save code from the clipboard and replaces the save on your device with it. Only paste codes you made yourself.</p>
+  <p>The app uploads neither. But once text is on your system clipboard it is outside the app's control: other apps and your keyboard can read it, and some phones sync clipboard contents elsewhere. That is your operating system's behaviour, not the game's.</p>
+  <p><strong>RESTORE FROM CLIPBOARD</strong> works the other way and replaces the save on your device. Only paste codes you made yourself.</p>
 
-  <h2>The in-game promotional cards</h2>
-  <p>Between some runs the game shows a full-screen card promoting another part of the game — a mode, a screen, or a feature. These are our own cards, and they are honest about being ours.</p>
-  <ul>
-    <li>There is no ad network and no advertising SDK in this app.</li>
-    <li>The cards are written into the game itself. Nothing is downloaded and nothing is fetched to display them.</li>
-    <li>Nothing is tracked or reported. There is no impression counting, no click reporting, no advertising ID, and no profiling.</li>
-    <li>Every card links to another screen inside the game. None of them opens a browser or leaves the app.</li>
-    <li>The only thing recorded is the id of the last card shown, saved on your device so the same card is not repeated back to back. How often a card appears is worked out from your own local run counter.</li>
-  </ul>
-  <p>The in-app "Quiet Hours" pack turns these cards off. Since the cards are ours and carry no tracking, turning them off changes what you see and nothing else.</p>
-
-  <h2>Store items and purchases</h2>
-  <p>In this version, items in the in-game store are recorded simply as a flag in your local save file. The app contains no payment or billing code, and no payment information, purchase receipt, or billing identifier is collected, stored, or transmitted by the game.</p>
-  <p>If real purchases are added in a future version, payment would be handled by Google Play under Google's own terms and privacy policy, and this page will be updated before that happens.</p>
-
-  <h2>Third parties</h2>
-  <p>The game shares no data with anyone, because it collects none and transmits none. There is no ad network, no analytics provider, no crash-reporting service, no social login, and no cloud save.</p>
-  <p>The one third party involved at all is Google Play, which distributes the app. Anything Google does when you download, update, or manage the app happens under Google's own privacy policy and is outside our control and outside this policy.</p>
+  <h2>In-app purchases</h2>
+  <p>Purchases are processed by Google Play. We never see or store your payment details, card number or billing address — Google handles all of it under <a href="https://policies.google.com/privacy">its own privacy policy</a>. The app records only whether an item is unlocked, as a flag in your local save file.</p>
 
   <h2>Children's privacy</h2>
-  <p>Juice Tower Defense collects no personal information from anyone, and that includes children. Nothing in the app is collected, stored off-device, or shared, so nothing about a child under 13 (or under 16, where that is the local threshold) is ever collected, used, or disclosed.</p>
-  <p>The game also has no features that put children in contact with other people: there is no chat, no online multiplayer, no user profile, no in-app browser, and no behavioural advertising. This is consistent with COPPA and with the Google Play Families policy.</p>
-  <p>If you are a parent or guardian and have a question about this, please email us at the address below.</p>
+  <p>This game is not directed at children. Its Google Play target audience is <strong>13 and over</strong>, and it is not part of the Designed for Families programme.</p>
+  <p>We do not knowingly collect personal information from children under 13. The game has no chat, no online multiplayer, no user profiles and no in-app browser, so there is no way for a child to share personal information through it or to be contacted by anyone.</p>
+  <p>If you are a parent or guardian with a concern, email <a href="mailto:bllearcorp@gmail.com">bllearcorp@gmail.com</a>. Deleting the advertising ID in Android settings, or buying the advert-removal option, stops advert-related collection entirely.</p>
 
-  <h2>How to delete your data</h2>
-  <p>We hold no data about you, so there is nothing for us to delete on our side. Everything the game creates lives on your device, and you control it completely.</p>
+  <h2>Data retention and deletion</h2>
+  <p>We hold no data about you, so there is nothing for us to delete. Everything the game creates is on your device and under your control:</p>
   <ul>
-    <li><strong>Uninstall the app.</strong> The save file, its backup, and the share image are stored in the app's private storage, so Android removes them along with the app. The app is set not to keep user data after uninstall and not to copy the save into Google's automatic cloud backup, so uninstalling really does remove it.</li>
-    <li><strong>Or clear the app's data without uninstalling.</strong> Android Settings &rarr; Apps &rarr; Juice Tower Defense &rarr; Storage &rarr; Clear data. This erases all saved progress and returns the game to a fresh state.</li>
+    <li><strong>Uninstall the app.</strong> The save, its backup and the share image live in private storage, so Android removes them with the app. The app is set not to retain data after uninstall and not to copy the save into Google's automatic cloud backup.</li>
+    <li><strong>Or clear the app's data:</strong> Android Settings &rarr; Apps &rarr; Juice Tower Defense &rarr; Storage &rarr; Clear data. This erases all progress and returns the game to a fresh state.</li>
+    <li><strong>For advert data held by Google</strong>, use the Android advertising ID controls above and Google's own <a href="https://myaccount.google.com/data-and-privacy">data and privacy controls</a>.</li>
   </ul>
-  <p>Please note: this version of the game does not have an in-game "erase save" button. The two methods above are how you remove your data. Both are permanent — there is no cloud copy to restore from, so export a save code first if you want to keep your progress.</p>
+  <p>Both local options are permanent — there is no cloud copy to restore from, so export a save code first if you want to keep your progress.</p>
+
+  <h2>Your rights</h2>
+  <p>Because we hold no personal data ourselves, a request to access, correct, export or erase data held by <em>us</em> has nothing to act on — there is no record of you to produce.</p>
+  <p>For the data Google collects to serve adverts, Google is the controller; its privacy policy and the controls linked above are the route to those rights. Where consent is required for personalised advertising — for example in the EEA and the UK — a consent form is shown before adverts load, and your choice is respected. You can change it later from the game's Settings screen.</p>
+  <p>We do not sell or share personal information in the sense used by the CCPA.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If the app changes in a way that affects this policy — for example if real purchases are added — this page will be updated and the "Last updated" date at the top will change. Material changes will be described here rather than quietly edited in.</p>
+  <p>If the app changes in a way that affects this policy, this page is updated and the "Last updated" date at the top changes. Material changes will be described here rather than quietly edited in.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy, or about the game and your data, can be sent to:</p>
+  <p>Questions about this policy, or about the game and your data:</p>
   <p><strong><a href="mailto:bllearcorp@gmail.com">bllearcorp@gmail.com</a></strong></p>
 
   <footer>
-    Juice Tower Defense &middot; <code>com.bllearcorp.juicetd</code> &middot; Last updated 27 July 2026
+    Juice Tower Defense &middot; <code>com.bllearcorp.juicetowerdefense</code> &middot; Last updated 27 July 2026
   </footer>
 
 </main>
